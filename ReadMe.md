@@ -132,18 +132,6 @@ Rabota zavershena.
 g++ -std=c++11 main.cpp quick_sort.cpp Shell_sort.cpp heap_sort.cpp prostye_vstavki_sort.cpp binary_vstavki_sort.cpp select_sort.cpp -o sorts
 ```
 
-
----
-
-## Требования
-
-* компилятор с поддержкой C++11 (g++ / MinGW / MSVC);
-* стандартные заголовки `<iostream>`, `<cstdlib>`, `<ctime>`;
-* `std::sort` и другие готовые алгоритмы не используются — все сортировки написаны вручную,
-  обмен элементов реализован собственными функциями.
-
----
-
 ## Автор
 
 Женихов Павел, группа ИТС.
