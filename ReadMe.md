@@ -12,7 +12,7 @@
 ```
 .
 ├── zagolovki.h                  объявления всех 12 функций библиотеки
-├── interface_sort.cpp           точка входа: меню, ввод N, вывод массивов
+├── bynary_vstavki_sort.cpp      точка входа: меню, ввод N, вывод массивов
 ├── prostoy_obmen_sort.cpp       простой обмен
 ├── prostye_vstavki_sort.cpp     простые вставки
 ├── shell_sort.cpp               сортировка Шелла
